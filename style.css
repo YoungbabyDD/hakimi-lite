@@ -1,0 +1,19 @@
+* { box-sizing: border-box }
+body { margin: 0; color: #17212e; background: #f1f4f6; font: 16px/1.55 system-ui, sans-serif }
+main { margin: 16px auto; padding: 14px; max-width: min(440px, calc(100% - 16px)); background: white; border: 1px solid #d8dee6; border-radius: 12px }
+header { display: flex; align-items: center; justify-content: space-between; gap: 8px }
+h1, h2 { margin: 0 }
+h1 { font-size: 27px }
+h2 { display: flex; justify-content: space-between; font-size: 16px; margin-bottom: 6px }
+h2 span, .tag { color: #455465 }
+.tag { margin: 0; font-size: 13px }
+section { margin-top: 16px }
+#board { position: relative; height: 140px; max-width: 278px; margin: auto; background: #eaf0f5; border-radius: 8px }
+button { font: inherit; color: inherit; cursor: pointer }
+button:focus-visible { outline: 2px solid #2165ce; outline-offset: 2px }
+#reset { background: white; border: 1px solid #7d8b9a; border-radius: 6px; padding: 8px 12px; min-height: 44px }
+.tile { position: absolute; width: 48px; height: 48px; background: #fff; border: 1px solid #536477; border-radius: 6px; font-size: 19px; font-weight: 700 }
+.tile:disabled { background: #cbd5df; cursor: default }
+#slots { padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; list-style: none }
+#slots li { text-align: center; background: #edf2f6; padding: 7px 0; border-radius: 4px; font-weight: 700 }
+#status { min-height: 2em; color: #244570 }
